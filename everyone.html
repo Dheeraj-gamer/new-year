@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy New Year 2027 • From Dheeraj</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e2c;color:#fff7dc;font-family:Georgia,serif;text-align:center}
+main{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;min-height:100svh;padding:120px 16px 100px;background:radial-gradient(ellipse at 50% 106%,#f5b674 0%,#584990 23%,#293967 42%,#11173c 65%,#070c22 100%)}
+main:after{content:'';position:absolute;inset:12px;border:1px solid #efc87566;outline:1px solid #edcc8440;outline-offset:5px;pointer-events:none}
+#sky,.hills{position:absolute;inset:0;z-index:-1;pointer-events:none}.hills{top:auto;width:100%;height:22%}
+.star{position:absolute;background:#e9f6ff;animation:shine 3s infinite alternate;border-radius:100%}
+@keyframes shine{from{opacity:.15}to{opacity:.95;box-shadow:0 0 7px 1px #ffd679}}
+.lamp{position:absolute;width:clamp(57px,10vw,158px);transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate;filter:drop-shadow(0 0 18px #ffae433d)}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+section{text-shadow:0 3px 15px #06292d}small,button{font:600 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#ffdf9c}
+h1{font-size:clamp(36px,7vw,94px);font-weight:400;line-height:1.08;margin:18px auto 0;letter-spacing:-.04em}
+.year{font-size:clamp(92px,min(23vw,21vh),190px);line-height:1.06;letter-spacing:-.055em;padding-right:.055em;background:linear-gradient(#ffdf88,#fff5c8 40%,#e6a64b 76%,#ffe9a9);background-clip:text;color:transparent;text-shadow:none}
+.to{font-style:italic;font-size:clamp(23px,4.4vw,48px);color:#ffedbf;margin:6px 0 24px}
+button{cursor:pointer;border:1px solid #fbe6b5;color:#193c39;background:linear-gradient(110deg,#e6ab50,#ffe8b1,#eaae52);border-radius:40px;padding:16px 24px;letter-spacing:1.6px;box-shadow:0 5px 24px #03171955;transition:.3s}button:hover{transform:translateY(-3px)}
+.sign{font-size:18px;margin:26px 0 0;font-style:italic}dialog{background:#fffae9;color:#164542;padding:32px 24px;border:6px double #bd944e;width:min(90vw,440px);border-radius:12px;font-size:clamp(17px,2.4vh,21px);line-height:1.5}dialog::backdrop{background:#001618cc;backdrop-filter:blur(6px)}dialog b{font-weight:400;font-size:1.3em}dialog button{padding:12px 20px}
+@media(max-width:600px){main{padding:152px 20px 104px}h1{font-size:10.4vw}.to{font-size:6.2vw}small{font-size:9px;letter-spacing:2px}.lamp{width:16vw;max-width:70px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+main{background:radial-gradient(ellipse 90% 64% at 50% 86%,#ffb770 0%,#7c5d96 23%,#313e7b 46%,#161f4e 77%,#050921 100%);padding:clamp(145px,22svh,240px) 17px max(145px,21svh)}
+canvas{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;z-index:-2}
+#sky{z-index:-1}.lamp{width:min(15vw,16svh,150px);filter:drop-shadow(0 0 12px #ffad4155)}
+.year{font-size:clamp(85px,min(27vw,19svh),190px);position:relative;filter:drop-shadow(0 4px 9px #002b2f77);background-image:linear-gradient(115deg,transparent 35%,#fffde2 48%,transparent 60%),linear-gradient(#ffc15e,#fff8d5 35%,#ffd173 62%,#cb8434 80%,#fff6bf);background-size:300% 100%,100% 100%;animation:gild 7s infinite}
+@keyframes gild{0%,40%{background-position:100% 0,0 0}80%,100%{background-position:0 0,0 0}}
+h1{font-size:min(10vw,8.5svh,88px);margin:11px 0 2px}
+.to{font-size:clamp(24px,min(6.8vw,5.1svh),50px);margin:6px 0 0}
+.sign{margin-top:16px;text-shadow:0 1px 4px #002727,0 0 12px #002727}
+.rule{margin:14px auto 18px;color:#e4ecff;display:flex;align-items:center;justify-content:center;gap:12px;font-size:14px}
+.rule:before,.rule:after{content:'';width:65px;height:1px;background:linear-gradient(90deg,transparent,#ffd57e)}
+.rule:after{transform:rotate(180deg)}
+button{outline:1px solid #fbd9869c;outline-offset:4px}button:focus-visible{outline:3px solid white}
+dialog{background:radial-gradient(ellipse,#fffcf0 45%,#fae8ba);border-radius:80px 80px 12px 12px;box-shadow:0 0 55px #ffc45844}
+dialog[open]{animation:rise .6s both}dialog::before{content:'✦  ⁕  ✦';display:block;color:#af722b;margin-bottom:12px;letter-spacing:6px}
+dialog::backdrop{background:#00161899;backdrop-filter:blur(2px)}
+@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+@media(max-width:600px){main{padding:135px 15px 145px}.lamp{width:min(18vw,83px)}}
+@media(max-height:520px) and (min-width:600px){main{padding:100px 16px 110px}}
+.to{font-size:clamp(20px,min(6.7vw,5.1svh),49px)}.star:nth-child(9n){width:10px!important;height:10px!important;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}.lamp{filter:drop-shadow(0 0 12px #ffb23d77)}dialog{color:#162452}small{color:#e5eaff}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="light" cy=".65" r=".65"><stop stop-color="#fffde0"/><stop offset=".47" stop-color="#ffcf55"/><stop offset="1" stop-color="#de5918"/></radialGradient>
+<symbol id="lantern" viewBox="0 0 100 240">
+<path stroke="#ffda92" d="M50 0V75"/><circle cx="50" cy="54" r="4" fill="#fff5c5"/><path fill="url(#light)" stroke="#ffe9ac" stroke-width="2" d="M50 72L61 120L97 137L61 151L50 204L39 151L3 137L39 120Z"/><path fill="#fff7d7" d="M22 101L50 128L78 101L60 137L78 171L50 146L22 171L40 137Z"/><circle cx="50" cy="137" r="8" fill="white"/><path stroke="#ffc976" d="M50 204V224"/><circle cx="50" cy="225" r="3" fill="#fff3cb"/></symbol></defs></svg>
+<main><canvas aria-hidden="true"></canvas><div id="sky"></div><section><small>✦ &nbsp; A New Year’s greeting &nbsp; ✦</small>
+<h1>Happy New Year</h1><div class="year">2027</div><div class="to">to you and your family</div><div class="rule">✦</div>
+<button id="openWish">✧ &nbsp; Open your wish</button><p class="sign">Best wishes, Dheeraj</p></section></main>
+<dialog aria-label="New Year wishes"><b>A wish for 2027</b>
+<p>May 2027 bring good health to everyone at home, laughter around your table, and plenty of reasons to celebrate together.</p>
+<p>I hope the year brings you a long-awaited “yes”, a few wonderful surprises, and more time with the people who make you smile.</p>
+<p><i>Best wishes,<br>Dheeraj</i></p><button id="back">Light up the sky ✧</button></dialog>
+<script>
+const sky=document.getElementById('sky'),note=document.querySelector('dialog');
+function lamp(x,y,size){const el=document.createElementNS('http://www.w3.org/2000/svg','svg');el.setAttribute('class','lamp');el.setAttribute('viewBox','0 0 100 240');el.innerHTML='<use href="#lantern"/>';el.style.cssText='left:'+x+'%;top:'+y+'px;translate:-50% 0;scale:'+size+';animation-delay:-'+Math.random()*5+'s';sky.append(el);return el}
+for(let i=0;i<145;i++){let el=document.createElement('span'),s=Math.random()*2+.6;el.className='star';el.style.cssText='top:'+Math.random()*80+'%;left:'+Math.random()*100+'%;width:'+s+'px;height:'+s+'px;animation-delay:-'+Math.random()*6+'s';sky.append(el)}
+for(let x of [10,90])lamp(x,-12,1);
+for(let x of [24,76])lamp(x,-23,.42);
+
+document.getElementById('openWish').onclick=()=>{note.showModal();celebrate(4)};
+document.getElementById('back').onclick=()=>{note.close();celebrate(10);if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+for(let i=0;i<7;i++){const el=lamp([14,83,7,94,19,79,11][i],sky.clientHeight,.45+Math.random()*.37);el.style.animation='none';el.style.clipPath='inset(30% 0 0)';el.animate([{transform:'translateY(0)'},{transform:'translateY(-'+(sky.clientHeight+450)/Number(el.style.scale)+'px)'}],{duration:4800+i*450,delay:i*270}).onfinish=()=>el.remove()}}
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),still=document.createElement('canvas'),b=still.getContext('2d'),tau=Math.PI*2;
+let W,H,D,particles=[],frame=0;
+function halo(x,y,r,color){
+ const a=b.createRadialGradient(x,y,0,x,y,r);a.addColorStop(0,color);a.addColorStop(1,'transparent');b.fillStyle=a;b.fillRect(x-r,y-r,r*2,r*2)
+}
+function paint(){
+ W=sky.clientWidth;H=sky.clientHeight;D=Math.min(devicePixelRatio,2);
+ canvas.width=still.width=W*D;canvas.height=still.height=H*D;b.setTransform(D,0,0,D,0,0);
+ let seed=336;const random=()=>((seed=seed*16807%2147483647)/2147483647);
+ const sea=H*.863,mx=W/2,my=Math.min(82,H*.094),r=Math.min(27,W*.054);
+ halo(mx,my,r*4,'#ffce6a55');
+ b.save();b.translate(mx,my);b.rotate(-.47);b.fillStyle='#ffe7a1';b.beginPath();b.arc(0,0,r,0,tau);b.fill();b.globalCompositeOperation='destination-out';b.beginPath();b.arc(r*.42,-r*.25,r*.94,0,tau);b.fill();b.restore();
+ b.strokeStyle='#ffdf8c88';b.lineWidth=.65;
+ for(let j=0;j<52;j++){let a=tau*j/52,u=r*1.4,v=u+(j%2?3:8);b.beginPath();b.moveTo(mx+u*Math.cos(a),my+u*Math.sin(a));b.lineTo(mx+v*Math.cos(a),my+v*Math.sin(a));b.stroke()}
+ for(let j=0;j<3;j++){
+ b.fillStyle=['#484178','#282953','#101432'][j];b.beginPath();b.moveTo(0,sea);
+ for(let x=0;x<=W;x++){
+ let d=Math.abs(x/W-.5)*2,y=sea-(.012+(d**1.5)*(.155-j*.048)*(.83+.18*Math.sin(x/48+j)+.06*Math.cos(x/13)+random()*.022))*H+j*4;
+ b.lineTo(x,y);if(j===2&&d>.46&&random()<.26){let t=(4+random()*26)*d;b.lineTo(x-3,y);b.lineTo(x,y-t);b.lineTo(x+3,y)}
+ }b.lineTo(W,sea);b.fill()}
+ let water=b.createLinearGradient(0,sea,0,H);water.addColorStop(0,'#666398');water.addColorStop(.33,'#262952');water.addColorStop(1,'#090d26');b.fillStyle=water;b.fillRect(0,sea,W,H-sea);
+ for(let i=0;i<110;i++){
+ let x=random()*W,y=sea-2-random()*6;if(Math.abs(x/W-.5)<.1)continue;
+ halo(x,y,7,'#ffb742a0');b.fillStyle='#ffe29b';b.fillRect(x,y,1.7,1.5);
+ b.fillStyle='#ffd98966';for(let k=0;k<6;k++)b.fillRect(x+random()*4-2,sea+k*2,random()*3,.9)}
+ for(let i=0;i<1900;i++){let f=random(),x=random()*W; b.fillStyle=Math.abs(x-mx)<(10+f*W*.13)*random()?'#ffdf8b99':'#90e5d722';b.fillRect(x,sea+f*(H-sea),random()*14,.4+random())}
+ for(let i=0;i<11;i++){
+ let x=W*(i+.4+random()*.4)/11,y=sea+(H-sea)*(.13+random()*.59),s=2+(y-sea)/16;
+ halo(x,y,s*4,'#ffb43ccc');b.fillStyle='#ffc661';b.beginPath();b.ellipse(x,y,s*1.4,s*.38,0,0,tau);b.fill();b.fillStyle='#fff6c1';b.beginPath();b.ellipse(x,y-s*.74,s*.32,s*.85,0,0,tau);b.fill();
+ for(let k=1;k<6;k++){b.fillStyle='#ffd28588';b.fillRect(x-random()*s,y+k*2,random()*s*1.6,1)}}
+ ctx.drawImage(still,0,0)
+}
+new ResizeObserver(paint).observe(sky);paint();celebrate(5);
+function celebrate(n){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ for(let i=0;i<n;i++)setTimeout(()=>{
+ const x=W*(i%2?.8+Math.random()*.1:.1+Math.random()*.1),y=H*(.16+Math.random()*.39),color=['#ffd071','#c7dcff','#ffe6af'][i%3];
+ for(let j=0;j<84;j++){let a=tau*j/84,r=Math.min(W*.25,H*.19)*(.42+.58*Math.random());particles.push({x,y,color,dx:r*Math.cos(a),dy:r*Math.sin(a),start:performance.now(),life:1250+Math.random()*700})}
+ if(!frame)frame=requestAnimationFrame(animate)
+ },i*440)
+}
+function animate(t){
+ ctx.globalAlpha=1;ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(still,0,0);
+ ctx.save();ctx.scale(D,D);particles=particles.filter(p=>t-p.start<p.life);
+ for(const p of particles){let u=Math.max(0,(t-p.start)/p.life),v=Math.max(0,u-.04),X=f=>p.x+p.dx*(1-(1-f)**3),Y=f=>p.y+p.dy*(1-(1-f)**3)+70*f*f;
+ ctx.strokeStyle=p.color;ctx.globalAlpha=(1-u)**1.5;ctx.beginPath();ctx.moveTo(X(v),Y(v));ctx.lineTo(X(u),Y(u));ctx.stroke();ctx.fillStyle='#fff3bd';ctx.fillRect(X(u),Y(u),1.5,1.5)}
+ ctx.restore();frame=particles.length?requestAnimationFrame(animate):0
+}
+</script></html>
